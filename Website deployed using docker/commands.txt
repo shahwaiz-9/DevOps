@@ -1,0 +1,18 @@
+// Important Points
+
+DockerFile: Give instructions to docker engine about the image. basically it is the core file in the circuit.
+
+// Commands
+
+
+docker ps
+dir
+docker start < container id >
+docker stop < container id >
+docker stats
+docker logs < container id >
+docker run -d -p 8080:80 -v ${PWD}:/usr/share/nginx/html nginx
+
+
+docker tag ai-web-app shahwaiz9/ai-web-app:v1
+push shahwaiz9/ai-web-app:v1 
